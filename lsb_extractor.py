@@ -139,4 +139,4 @@ if __name__ == "__main__":
     print("主函数: extract_file_from_image(img, output_filename)")
     print("  - 接收: PIL Image对象")
     print("  - 返回: PIL Image对象（提取到的隐藏图像，如果失败则为None）")
-    print("  - 副作用: 无磁盘写入")
+    print("  - 无副作用: 无磁盘写入")
