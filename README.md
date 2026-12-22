@@ -50,3 +50,7 @@ uv run reverse_with_info.py
 2. 发现新的PNG文件时自动处理
 3. 将结果保存到 `./processed_png/`
 4. 将原文件移到 `./used_png/`
+
+## 许可
+
+本项目采用 [MITNC-1.0](./LICENSE)，允许修改、分发和商用。授权范围不包括 Anthropic 及第 2 条列明的其他主体。
